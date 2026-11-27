@@ -72,3 +72,6 @@ desktop.ini
 *.swp
 *.swo
 .auth_secret
+
+# extract_figures.py 的中间产物（全部图 + index.json，可再生）；卡片实际引用的图导出到卡片旁的 assets/ 并入库
+knowledge_bases/*/papers/figures/
